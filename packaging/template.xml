@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PackageClass><Version>2.0</Version><Dependencies><Items><DependencyItem><Type>MediaPortal</Type><Id /><MinVersion><Major>1</Major><Minor>4</Minor><Build>0</Build><Revision>0</Revision></MinVersion><MaxVersion><Major>1</Major><Minor>999</Minor><Build>999</Build><Revision>999</Revision></MaxVersion><WarnOnly>true</WarnOnly><Message>Update Control 1.9.1.999 targets MediaPortal 1.39. Other MP1 releases are unverified.</Message><Name>MediaPortal</Name><Condition>None</Condition></DependencyItem><DependencyItem><Type>Installer</Type><Id /><MinVersion><Major>1</Major><Minor>4</Minor><Build>0</Build><Revision>0</Revision></MinVersion><MaxVersion><Major>1</Major><Minor>999</Minor><Build>999</Build><Revision>999</Revision></MaxVersion><WarnOnly>true</WarnOnly><Message>Update Control 1.9.1.999 targets MediaPortal 1.39. Other MP1 releases are unverified.</Message><Name>Installer</Name><Condition>None</Condition></DependencyItem></Items></Dependencies><Sections>
+    <Items>
+      <SectionItem Guid="d97ebd9c-3549-4c06-a060-90c6b0632c6d" Name="Welcome Screen" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>Welcome to the Setup Wizard for [Name]</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Description">
+              <Value>This will install [Name] v[Version] on your computer.
+It is recommended that you close all other applications before continuing.
+
+Click Next to continue or Cancel to exit Setup.
+              </Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Welcome Screen</PanelName>
+        <WizardButtonsEnum>NextCancel</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="333cee58-2959-4ca5-963b-03fa0855b872" Name="Install Section" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header Title">
+              <Value>Status</Value>
+              <ValueType>String</ValueType>
+              <Description>Header title</Description>
+            </SectionParam>
+            <SectionParam Name="Header description">
+              <Value>Please wait while UpdateControl is being installed</Value>
+              <ValueType>String</ValueType>
+              <Description>Description of section, shown in under section title</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items>
+            <ActionItem Name="InstallFiles" ActionType="InstallFiles" ConditionGroup="" Condition="None">
+              <Params>
+                <Items />
+              </Params>
+              <ExecuteLocation>AfterPanelShow</ExecuteLocation>
+            </ActionItem>
+            </Items>
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Install Section</PanelName>
+        <WizardButtonsEnum>Next</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="82526a60-4ec1-49d2-a9e3-5c20bb23f470" Name="Setup Complete" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>The Setup Wizard has successfully installed [Name].</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Show radio buttons">
+              <Value>NO</Value>
+              <ValueType>Bool</ValueType>
+              <Description>Use radiobutton in place of combobox</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Setup Complete</PanelName>
+        <WizardButtonsEnum>Finish</WizardButtonsEnum>
+      </SectionItem>
+    </Items>
+  </Sections><GeneralInfo><Name>Update Control 1.9.1.999 (MP 1.39)</Name><Id>7b2e4c1a-9d3f-4a6b-8e2c-5f1a0b9c8d7e</Id><Author>Micropolis; MediaPortal 1.39 rebuild by gheitmann</Author><HomePage>https://github.com/gheitmann/UpdateControl</HomePage><ForumPage /><UpdateUrl /><Version><Major>1</Major><Minor>9</Minor><Build>1</Build><Revision>999</Revision></Version><ExtensionDescription>Process plugin that checks Windows Update for pending software updates when MediaPortal starts (Windows Update Agent COM API, Microsoft.Update.Session) and publishes the count as skin properties (#UpdateControl.PendingUpdates, #UpdateControl.Status, #UpdateControl.LastCheck). Setup dialog in MediaPortal Configuration. Clean-room rebuild for MediaPortal 1.39 of Update Control (Micropolis).</ExtensionDescription><VersionDescription>1.9.1.999: clean-room rebuild for MediaPortal 1.39 (the original Update Control has no public source). Process plugin, AnyCPU, .NET 4.7.2 - check runs in a background thread at startup; setup dialog with Check now / Open Windows Update / Save. Verified in the 1.39 x64 and x86 clients: Windows Update Agent query returns the pending count and logs it; installing updates stays in Windows Update (needs admin rights).</VersionDescription><DevelopmentStatus>Stable</DevelopmentStatus><OnlineLocation /><ReleaseDate>2026-12-15T00:00:00</ReleaseDate><Tags>windowsupdate,update,system</Tags><Location /><PlatformCompatibility>AnyCPU</PlatformCompatibility><Params><Items><SectionParam Name="Icon"><Value /><ValueType>File</ValueType></SectionParam><SectionParam Name="Online Icon"><Value /><ValueType>String</ValueType></SectionParam><SectionParam Name="Configuration file"><Value /><ValueType>Template</ValueType></SectionParam><SectionParam Name="Online Screenshots"><Value /><ValueType>String</ValueType></SectionParam><SectionParam Name="Force to uninstall on update"><Value>no</Value><ValueType>Bool</ValueType></SectionParam></Items></Params></GeneralInfo><Groups><Items><GroupItem Name="Default"><ParentGroup /><DisplayName>Main</DisplayName><DefaulChecked>true</DefaulChecked><Description>Update Control process plugin</Description><Files><Items><FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>_other/%Plugins%/Process/UpdateControl.dll</LocalFileName><ZipFileName>Installer{CopyFile}\{b4e15e4b-00ba-5587-afa6-5c1b218c1059}-UpdateControl.dll</ZipFileName><DestinationFilename>%Plugins%\Process\UpdateControl.dll</DestinationFilename></FileItem></Items></Files></GroupItem></Items></Groups></PackageClass>
