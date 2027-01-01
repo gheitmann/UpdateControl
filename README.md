@@ -1,5 +1,13 @@
 # Update Control for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/plugins/system-utilities/update-control
+- Original author(s): Micropolis
+- Licence: No licence restrictions apply to this clean-room rebuild; the original source is unavailable and all rights remain with the original author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 A MediaPortal **process plugin** that checks Windows Update for pending software
 updates when MediaPortal starts (in a background thread, using the Windows Update
 Agent COM API `Microsoft.Update.Session`) and publishes the result as skin
